@@ -4,6 +4,16 @@ A lightweight **Kotlin + Jetpack Compose** Android Bluetooth learning and diagno
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/server.png" alt="BtLab Server Tab" width="300" />
+</p>
+
+> Captured on **CPH2781 (Android 17 / API 37)**. Additional tab screenshots (`BLE`, `Classic`, `Log`) can be added under `docs/screenshots/`.
+
+---
+
 ## Highlights
 
 - **BLE + Classic in one app**: LE scanning, GATT client (discover, read, write, notify/indicate), Classic inquiry discovery, pairing/bonding, A2DP & HFP profile proxies, and a custom BLE Peripheral / GATT Server.
