@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.BtLab" parent="android:Theme.Material.NoActionBar" />
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Classic audio / headset -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,15 L4,12 A8,8 0 0,1 20,12 L20,15"
+        android:strokeWidth="2"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,14 L6,14 A1.5,1.5 0 0,1 7.5,15.5 L7.5,18.5 A1.5,1.5 0 0,1 6,20 L5.5,20 A1.5,1.5 0 0,1 4,18.5 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#000000"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M20,14 L18,14 A1.5,1.5 0 0,0 16.5,15.5 L16.5,18.5 A1.5,1.5 0 0,0 18,20 L18.5,20 A1.5,1.5 0 0,0 20,18.5 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#000000"
+        android:strokeLineJoin="round" />
+</vector>
